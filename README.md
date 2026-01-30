@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Тестовое задание: 4А.Консалтинг
 
-## Getting Started
+Стек: TypeScript, React, NextJS, TailwindCSS 
 
-First, run the development server:
+Библиотеки:
+- gsap - для реализации анимаций
 
-```bash
+Макет: https://www.figma.com/design/e91lstrzJg1HcxAKWeOCUF/%D0%A2%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B5-Frontend--Copy-?node-id=7055-90&t=IJ29BU8vH91eWTjK-0
+
+Структура проекта: 
+- src/ — исходные файлы проекта
+- src/app - папка с роутами
+- src/context - папка с компонентами контекста
+- src/shared - папка с переиспользуемым кодом и компонентами
+- src/widgets - папка с компонентами виджетов 
+
+Важные файлы:
+- src/app/layout.tsx - основной лейаут проекта
+- src/app/page.tsx - главная страница
+- src/app/loading.tsx - компонент предзагрузки
+- src/app/not-found.tsx - страница ошибки
+
+## Установка и запуск
+Для установки и запуска проекта необходимо выполнить команды:
+
+```
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Сборка
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+npm run build
+```
